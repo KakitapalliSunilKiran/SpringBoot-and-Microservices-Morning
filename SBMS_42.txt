@@ -1,0 +1,8 @@
+Spring starter Security 
+OAuth2 client
+
+In the registration process 
+get the client id and client secret
+
+Home page url : pointing domain (localhost:8080)
+callback url : Actual resource  (http://localhost:8080/login/oauth2/code/github)

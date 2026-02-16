@@ -1,0 +1,32 @@
+Eureka server :
+================
+Eureka is also called service registry 
+it is used to maintain all apis information like name ,status , url
+of the api 
+Eureka Server provided by Spring cloud netflix library
+it will provide user interface or dashboard to get apis info 
+
+Eurekha server 
+Eurekha client (manual registration and Automatic registration of clients)
+===========================================================
+eureka:
+  client:
+    register-with-eureka: false
+================================================
+Steps to develop Spring Admin Server :
+=====================================
+1. create Spring boot application with Admin Server dependency
+2. Configure @EnableAdminServer annoation at the runner class 
+3. Change port number 
+4. Run boot Application 
+5. Access Application URL in the browser (We can see the Admin UI)
+================================================
+Steps to develop Api as client 
+==============================
+Create a Spring boot application with below dependencies 
+    - eureka discovery client
+    -admin-client 
+
+    -starter web 
+    devtools
+    actuator

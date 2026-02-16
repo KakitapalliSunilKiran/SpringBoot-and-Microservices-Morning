@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: SpringSecurity_Oauth
+
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            client-id: Ov23liNA0RQXd6nnLmXv
+            client-secret: 964ee41210d011c40d4dd847c9aefbe09a35484a
+            scope:
+              - email
+              - profile

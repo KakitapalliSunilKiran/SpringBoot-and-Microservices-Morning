@@ -1,0 +1,33 @@
+JWT :
+======
+Json web token 
+
+Jwt we used for 3 purposes 
+
+1. Authentication
+2. Authorization
+3. SSO 
+
+JWT token it contains 3 parts 
+1. Header
+2. Payload
+3. Signature
+
+Header contains type of algorithm and which encryption algorithm 
+      we are using also 
+
+Payload : 
+  iss (issuer) : who is issuing the JWT token 
+  sub : identifies the user 
+
+  public claims 
+
+  private claims : private key is helped tp cross check with resource
+                  with Authentication
+
+Signature :
+  Encoded (Header)
+  Encoded (payload)
+  Secret key 
+
+  Encoded (Header).Encoded (payload).secret-key 

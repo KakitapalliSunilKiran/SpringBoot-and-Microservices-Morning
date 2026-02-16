@@ -1,0 +1,11 @@
+Config Server:
+=============
+Steps to develop config server
+
+1. create a git repo keep required yml files for microservices 
+   Note : for yml file we should give spring boot app name 
+   app name buses then file name buses.yml 
+
+2. first we should add annotation @EnableConfigServer 
+
+

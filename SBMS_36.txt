@@ -1,0 +1,47 @@
+for checked exception no rollback happens
+for this to happen @Transactional(rollbackfor=exception.class)
+
+Required:
+=========
+if transaction already there: 
+    continue with same transaction
+else:
+   create a new transaction 
+
+Required_New:
+===========
+if transaction alread there :
+     it halts the parents transaction
+     it creates a new transaction
+     it will resume old transaction
+else:
+   it will create new transaction
+=================================
+
+mandatory: 
+if parent transaction is present:
+    continue with same 
+else 
+   throw exception 
+================================
+if no transaction is not present
+org.springframework.transaction.IllegalTransactionStateException: No existing transaction found for transaction marked with propagation 'mandatory'
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:394) ~[spring-tx-7.0.2.jar:7.0.2]
+===================================================
+never:
+if parent transaction is there :
+   it will throw exception
+else:
+  it will continue with out transaction 
+======================================================
+
+org.springframework.transaction.IllegalTransactionStateException: Existing transaction found for transaction marked with propagation 'never'
+=========================================================================
+Supports :
+===========
+if parent transaction is there :
+     it will support
+else :
+   it wont create a new transaction (normal code)
+==================================================================	
+    

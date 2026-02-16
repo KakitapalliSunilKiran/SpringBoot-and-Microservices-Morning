@@ -1,0 +1,20 @@
+We are hitting the greet APi 
+greet Api will internally call welcome api via Feign client
+(Which is running on 3 servers)
+Fiegn clinet uses ribbon to invoke which instance of welcome api 
+using ribbon 
+
+Web client and rest template both uses url 
+because of this when port getting changed then defnitely 
+it will impact the communication
+because of this reason we are going with Feign which is
+operating on the name of microservice 
+
+
+url 
+secret
+defaultzone 
+
+
+suppose you are trying to communicate some external 3rd party 
+api which is 

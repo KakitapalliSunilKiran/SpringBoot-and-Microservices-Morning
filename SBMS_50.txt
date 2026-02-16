@@ -1,0 +1,52 @@
+Aws : 
+  How to use multiple Aws services from Spring boot application 
+  7 classes 
+GCP 
+
+Azure 
+
+Docker 
+
+kubernates 
+======================================================
+EC2 :
+it stands for Elastic Cloud computing , it is rented server provided
+by cloud vendor AWS 
+instead of onpremise industry has moved to cloud computing 
+======================================================
+What is Jar file : 
+How to generate Jar file 
+in target folder 
+how to generate Jar file in Eclipse 
+=====================================
+we should install maven 
+
+Home path you should copy to environment variables 
+bin path you should copy to path variable
+
+mvn clean install 
+============================
+Simple spring boot app
+generate jar file 
+create an ec2 instance 
+connect that ec2 instance from your local git bash 
+upload jar file to the ec2 instance via git bash
+install java ec2 instance 
+start server 
+find public ip address in the browser with your developed api 
+===================================================
+//to upload security file
+chmod 400 sbmsmorn.pem
+//login to ec2 instance from gitbash
+ssh -i sbmsmorn.pem ec2-user@13.218.76.87
+//upload jar file from git bash to ec2 instance 
+scp -i sbmsmorn.pem ec2deploy-0.0.1-SNAPSHOT.jar ec2-user@13.218.76.87:/home/ec2-user/
+//install Java 
+sudo dnf install java-17-amazon-corretto -y
+//start the jar file
+java -jar ec2deploy-0.0.1-SNAPSHOT.jar
+
+inbound rules 
+  8080 custom tcp can access my resource 
+
+outbound

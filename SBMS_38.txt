@@ -1,0 +1,18 @@
+DB Authentication
+=================
+first we will register few users
+username and password(encrypted form we will store in Db)
+======================
+Login :
+user clicks login 
+===================================
+Brcyptencoder password
+Userdetailsservice
+DAOAuthentication Provider 
+Authmanager 
+Security Filter chain
+=================================
+What is the purpose of security filter chain :
+----------------------------------------------
+end points will be permitted with certain roles 
+

@@ -1,0 +1,25 @@
+There are 2 ways of programming
+Programmatic approach
+Declarative approach 
+===============================
+Declarative appraoch we will propagation types 
+
+Required
+Required_New
+Mandatory
+Never 
+Supports 
+NotSupported
+====================================================
+if you want to make multiple methods into Single transaction or not 
+====================================================
+if there are 2 methods part of a transaction , those 2 methods should not be part of same class
+Reason Spring AOP 
+=====================================================
+Required 
+=========
+if transaction already exists:
+    continue with the transaction
+else 
+    create a new transaction
+========================================================

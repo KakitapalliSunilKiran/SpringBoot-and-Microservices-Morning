@@ -1,0 +1,19 @@
+What is config server :
+========================
+It is centralized repo 
+
+if we have kept all the secrets , credentials ,url 
+in app.properties 
+some property has got changed
+do we need to perform re deployment
+to avoid this we place all those things in
+centralized git repo and we will connect our config server
+with git repo 
+our clients will connect with config repo 
+
+git repo ---> Config server -> Config clients
+
+What ever the properties name for yml file in gitrepo 
+spring boot application should have the same name
+
+https://github.com/KakitapalliSunilKiran/Config_properties

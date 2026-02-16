@@ -1,0 +1,59 @@
+What made Microservices comes into picture
+=========================================
+Monolithic 
+==========
+1. It is Single point of failure . if one functionality
+of the Application got broken it will impact whole Application
+2. Debugging and testing is very difficult
+3. Deployment of whole application is again costly
+4. Scaling is also difficult
+
+Debit 
+credit
+with draw 
+show balance
+statement
+Mutual funds
+health
+===============================================================
+Microservices challenges
+========================
+1. bounded context 
+   100 functionalities -> 20,30,
+
+   apis -> microservices
+
+   microservices ->
+
+2. Repeated infrastrcture
+   Each service has own db , messaging Q, Cache 
+   waste of memory 
+
+3. Limited visiblity of a developer 
+
+4. Network is a challenge
+5.  latency is high 
+===========================================================
+Api gateway
+Eurekaha server
+Admin server
+Zipkin server 
+Config server 
+Multiple microservices
+Feign client
+Rest template 
+kafka (MQ)
+Cache 
+
+fallback
+circuit breaker
+Resillence 4j
+===========================================================
+Deployment on cloud 
+AOP 2 classes
+Dockerzing kubernatres
+===========================================
+chekin commit code 
+===================================================
+
+
